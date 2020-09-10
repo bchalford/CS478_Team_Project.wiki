@@ -1,14 +1,14 @@
 Team Proposal for Unity Game Project
 
-Motivation:
+> Motivation:
 
-Project is creating a 2D Platformer in Unity with trajectory based movements. 
+> Project is creating a 2D Platformer in Unity with trajectory based movements. 
 
-Character: Glop (It's a blob)
+> Character: Glop (It's a blob)
 
-Game: 2D Game Platformer using slingshot-like movement.and having sticky properties 
+> Game: 2D Game Platformer using slingshot-like movement.and having sticky properties 
 
-Story: Glop is about a ball of slime named Glop. Glop was created in a lab by a scientist named Dr. Billy Wonka. Billy was attempting to make candy so addicting that it would be the only candy you’ll ever want to eat again. He accidentally added too much of their secret formula, and Glop was created. Glop quickly became sentient and wanted to escape the lab to find a stickier and slimier place to live.
+> Story: Glop is about a ball of slime named Glop. Glop was created in a lab by a scientist named Dr. Billy Wonka. Billy was attempting to make candy so addicting that it would be the only candy you’ll ever want to eat again. He accidentally added too much of their secret formula, and Glop was created. Glop quickly became sentient and wanted to escape the lab to find a stickier and slimier place to live.
 
 Similar projects to this project are JumpKing, AngryBirds, and Super Meat Boy
  
