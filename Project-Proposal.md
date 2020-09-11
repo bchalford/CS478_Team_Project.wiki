@@ -1,6 +1,6 @@
 Team Proposal for Unity Game Project
 
-> Motivation:
+**Motivation:**
 
 > Project is creating a 2D Platformer in Unity with trajectory based movements. 
 
