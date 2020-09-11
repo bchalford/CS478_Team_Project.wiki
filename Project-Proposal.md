@@ -15,6 +15,7 @@ Similar projects to this project are JumpKing, AngryBirds, and Super Meat Boy
 Inspired by multiple mechanics from popular games
  
 > Techniques:
+
 Unity
 C#
 PC 
@@ -26,6 +27,7 @@ To test this project works we each will play the game to find bugs, issues, or w
 Create a team in GitHub.
  
 > Risks
+
 Potentially our scope will be too wide or our lack of experience would keep us from completing the project in full and on time.
 
 Perform research on core mechanics of the game and the time required to create them. Then, we can focus on adding features secondary.
