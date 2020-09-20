@@ -1,11 +1,11 @@
 User Story for Team Project
 
-Title: Level Design
-Priority: 1
-Units: 1 week
-As a developer
-I want to create a level for the player
-so that the game has content
+Title: Level Design \n
+Priority: 1 \n
+Units: 1 week \n
+As a developer \n
+I want to create a level for the player \n
+so that the game has content \n
 
 Title: Character Movement
 Priority: 2
