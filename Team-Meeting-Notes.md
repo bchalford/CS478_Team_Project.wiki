@@ -1,0 +1,28 @@
+Meeting Date
+Sep 16, 2020
+Duration
+120 minutes
+Absent
+none
+Meeting Summary
+- What have you done?
+We discussed the project proposal and the presentation for the next week 
+- What are you working on?
+We are working on the User Story Assignment, the Presentation, and our project proposal.
+- What do you plan to do next?
+Next week, we plan to give our presentation and turn in the User Story Assignment. 
+
+
+Meeting Date
+Sep 19, 2020
+Duration
+60 minutes
+Absent
+none
+Meeting Summary
+- What have you done?
+we discussed the Dev Setup and the User Story Template
+- What are you working on?
+We are working on the User Story Template and uploading the Dev Setup to Github
+- What do you plan to do next?
+We plan to start working on our game
