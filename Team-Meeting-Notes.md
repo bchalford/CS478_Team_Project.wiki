@@ -26,3 +26,17 @@ we discussed the Dev Setup and the User Story Template
 We are working on the User Story Template and uploading the Dev Setup to Github
 - What do you plan to do next?
 We plan to start working on our game
+
+Meeting Date
+Sep 23, 2020
+Duration
+60 minutes
+Absent
+none
+Meeting Summary
+- What have you done?
+we discussed how the presentation went and refined our user stories
+- What are you working on?
+Refining user stories and downloading Unity Hub
+- What do you plan to do next?
+We plan to start working on our game
