@@ -40,3 +40,17 @@ we discussed how the presentation went and refined our user stories
 Refining user stories and downloading Unity Hub
 - What do you plan to do next?
 We plan to start working on our game
+
+Meeting Date 
+Sep 26, 2020 
+Duration 
+60 minutes 
+Absent 
+none 
+Meeting Summary
+- What have you done? 
+We worked on getting everyone ready to code and discussed level design.
+- What are you working on? 
+Starting to create the first level and get assets ready.
+- What do you plan to do next? 
+We plan to have a working main menu and a level to start testing player movement.
