@@ -54,3 +54,18 @@ We worked on getting everyone ready to code and discussed level design.
 Starting to create the first level and get assets ready.
 - What do you plan to do next? 
 We plan to have a working main menu and a level to start testing player movement.
+
+Meeting Date
+Sep 30, 2020
+Duration
+30 minutes
+Absent
+none
+Meeting Summary
+- What have you done?
+We discussed lab 4 and our weekly deliverables
+- What are you working on?
+Lab 4 and weekly deliverables
+- What do you plan to do next?
+Finish Lab 4 and work on our first deliverables
+
