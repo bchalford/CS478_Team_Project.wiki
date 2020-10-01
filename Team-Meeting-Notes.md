@@ -58,7 +58,7 @@ We plan to have a working main menu and a level to start testing player movement
 Meeting Date
 Sep 30, 2020
 Duration
-60 minutes
+90 minutes
 Absent
 none
 Meeting Summary
