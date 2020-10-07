@@ -12,7 +12,7 @@ Input Diagram
 ![Input Class Diagram](https://i.imgur.com/nmz7xHc.png)
 
 
-World 
+World Diagram
 
 
 ![World Class Diagram](https://i.imgur.com/yazBnau.png)
