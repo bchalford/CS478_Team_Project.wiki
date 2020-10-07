@@ -4,6 +4,15 @@ Component Diagram
 
 Class Diagrams:
 
-Mouse - https://i.imgur.com/nmz7xHc.png
 
-World - https://i.imgur.com/yazBnau.png
+
+Input Diagram 
+
+
+![Input Class Diagram](https://i.imgur.com/nmz7xHc.png)
+
+
+World 
+
+
+![World Class Diagram](https://i.imgur.com/yazBnau.png)
