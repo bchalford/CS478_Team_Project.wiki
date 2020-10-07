@@ -69,3 +69,31 @@ Lab 4 and weekly deliverables
 - What do you plan to do next?
 Finish Lab 4 and work on our first deliverables
 
+
+Meeting Date
+Oct 3, 2020
+Duration
+90 minutes
+Absent
+none
+Meeting Summary
+- What have you done?
+We discussed lab 4 
+- What are you working on?
+Lab 4 
+- What do you plan to do next?
+Finish Lab 4 
+
+Meeting Date
+Oct 7, 2020
+Duration
+90 minutes
+Absent
+none
+Meeting Summary
+- What have you done?
+We worked on lab 4
+- What are you working on?
+Code Design in UML
+- What do you plan to do next?
+Start working in Unity
