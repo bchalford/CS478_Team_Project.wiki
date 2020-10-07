@@ -6,13 +6,13 @@ Class Diagrams:
 
 
 
-Input Diagram 
+World Diagram 
 
 
 ![Input Class Diagram](https://i.imgur.com/nmz7xHc.png)
 
 
-World Diagram
+Input Diagram
 
 
 ![World Class Diagram](https://i.imgur.com/yazBnau.png)
