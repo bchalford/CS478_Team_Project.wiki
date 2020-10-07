@@ -1,4 +1,6 @@
-Component Diagram - https://i.imgur.com/TvSwMAj.png
+Component Diagram 
+
+![Component Diagram](https://i.imgur.com/TvSwMAj.png)
 
 Class Diagrams:
 
