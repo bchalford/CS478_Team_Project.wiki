@@ -97,3 +97,18 @@ We worked on lab 4
 Code Design in UML
 - What do you plan to do next?
 Start working in Unity
+
+Meeting Date
+Oct 14, 2020
+Duration
+60 minutes
+Absent
+none
+Meeting Summary
+- What have you done?
+We worked in Unity
+- What are you working on?
+Character movement in Unity
+- What do you plan to do next?
+Coding in Unity
+
