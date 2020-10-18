@@ -112,3 +112,17 @@ Character movement in Unity
 - What do you plan to do next?
 Coding in Unity
 
+Meeting Date
+Oct 17, 2020
+Duration
+60 minutes
+Absent
+none
+Meeting Summary
+- What have you done?
+We worked in Unity
+- What are you working on?
+Gave roles to everyone in the group and worked on level 1
+- What do you plan to do next?
+Coding in Unity
+
