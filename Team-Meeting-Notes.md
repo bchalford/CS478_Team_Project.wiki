@@ -126,3 +126,17 @@ Gave roles to everyone in the group and worked on level 1
 - What do you plan to do next?
 Coding in Unity
 
+
+Meeting Date
+Oct 21, 2020
+Duration
+120 minutes
+Absent
+none
+Meeting Summary
+- What have you done?
+We worked on lab 5
+- What are you working on?
+We are working on setting up lab 5 and the unit testing
+- What do you plan to do next?
+Next week, we plan to work on other levels and menu screens 
