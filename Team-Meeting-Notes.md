@@ -142,6 +142,20 @@ We are working on setting up lab 5 and the unit testing
 Next week, we plan to work on other levels and menu screens 
 
 Meeting Date
+Nov 21, 2020
+Duration
+60 minutes
+Absent
+none
+Meeting Summary
+- What have you done?
+worked on phase 2
+- What are you working on?
+Talked about our progress for phase 2
+- What do you plan to do next?
+Next week, we plan on finishing up phase 2 implementations and work on the presentation 2
+
+Meeting Date
 Nov 28, 2020
 Duration
 60 minutes
