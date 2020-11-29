@@ -140,3 +140,17 @@ We worked on lab 5
 We are working on setting up lab 5 and the unit testing
 - What do you plan to do next?
 Next week, we plan to work on other levels and menu screens 
+
+Meeting Date
+Nov 28, 2020
+Duration
+60 minutes
+Absent
+none
+Meeting Summary
+- What have you done?
+worked on finishing up phase 2
+- What are you working on?
+We worked on the presentation and proposal for phase 2
+- What do you plan to do next?
+Next week, we plan to give our presentation
